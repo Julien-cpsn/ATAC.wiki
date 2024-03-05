@@ -48,11 +48,39 @@
 
 ![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/4e7d2fdf-6a88-491d-8a49-611576493b59)
 
-## Headers
+### Headers
 
 ![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/3d6623b9-ece3-4269-9b30-885247a930e6)
 
-## Body
+### Body
 
 ![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/967af326-051a-4c0b-822d-87b0d74f2c94)
+
+![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/ed811028-1150-4f3d-87b7-e4f54c84f638)
+
+- No Body
+- Plain Text
+- JSON
+- HTML
+- XML
+
+### Settings
+
+![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/ece30e6a-8bcd-4632-be3a-2797a37268c8)
+
+## Response
+
+![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/1a51af8a-dae2-4972-825f-0c291ce0bd18)
+
+### Body
+
+![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/09b2f91f-a1cd-48b2-aca2-e262cc2bbd27)
+
+### Cookies
+
+![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/e6abe9cf-c019-402f-bc72-a5c5d934ad19)
+
+### Headers
+
+![image](https://github.com/Julien-cpsn/ATAC/assets/64107022/2b8bf141-cd9d-4903-b03c-24ec4add713c)
 
