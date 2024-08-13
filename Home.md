@@ -1,1 +1,1 @@
-The docs have been moves to https://atac.julien-cpsn.com/
+The docs have been moved to https://atac.julien-cpsn.com/
